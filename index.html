@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hirak Debadhikary | Software Engineer</title>
-  <meta name="description" content="Hirak Debadhikary, a software engineer who builds fast, scalable web applications with React, TypeScript and Node.js." />
+  <meta name="description" content="Hirak Debadhikary, a web and mobile product engineer who ships Next.js, Astro and React Native apps across web, iOS and Android." />
   <meta name="author" content="Hirak Debadhikary" />
-  <meta property="og:title" content="Hirak Debadhikary | Software Engineer" />
-  <meta property="og:description" content="Software engineer building fast, scalable web applications with React, TypeScript and Node.js." />
+  <meta property="og:title" content="Hirak Debadhikary | Web & Mobile Product Engineer" />
+  <meta property="og:description" content="I ship products across web, iOS and Android, from Next.js and Astro to React Native and store releases." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://hirak-debadhikary.github.io/assets/hirak.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -32,120 +32,350 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ============ NAV ============ -->
+  <!-- ============ HEADER (scrolls away with the page) ============ -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#top" class="brand" aria-label="Back to top">
+      <a href="#top" class="brand magnetic" aria-label="Back to top">
         <span class="brand__mark">HD</span>
         <span class="brand__name">Hirak Debadhikary</span>
       </a>
 
-      <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Work</a>
         <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
         <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav__actions">
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+        <button class="theme-toggle magnetic" type="button" data-theme-toggle aria-label="Switch colour theme">
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <a class="btn btn--small btn--solid nav__cta" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Résumé</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-          <span></span><span></span>
-        </button>
+        <a class="btn btn--small btn--solid nav__cta magnetic" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Résumé</a>
+        <button class="nav__menu" type="button" data-menu-open aria-haspopup="dialog">Menu</button>
       </div>
     </div>
   </header>
+
+  <!-- Round menu button that scales in once the header has scrolled away -->
+  <button class="fab magnetic" id="fab" type="button" data-menu-open aria-label="Open menu" aria-haspopup="dialog">
+    <span class="fab__lines"><span></span><span></span></span>
+  </button>
+
+  <!-- Slide-in menu panel -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="menu__backdrop" data-menu-close></div>
+    <aside class="menu__panel" data-lenis-prevent>
+      <button class="menu__close magnetic" type="button" data-menu-close aria-label="Close menu">
+        <span class="fab__lines is-x"><span></span><span></span></span>
+      </button>
+      <p class="mono menu__label">Navigation</p>
+      <nav class="menu__links">
+        <a href="#top">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="menu__foot">
+        <p class="mono menu__label">Socials</p>
+        <ul>
+          <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:debadhikaryhirak@gmail.com">Email</a></li>
+        </ul>
+        <button class="btn btn--ghost btn--small" type="button" data-theme-toggle>Toggle theme</button>
+      </div>
+    </aside>
+  </div>
 
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero" id="top">
       <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow reveal"><span class="dot"></span> Available for new opportunities</p>
+        <div class="hero__copy" data-hero-copy>
+          <p class="eyebrow reveal"><span class="dot"></span> Open to remote roles · UK/EU · US · APAC</p>
           <h1 class="hero__title reveal">
             Hirak<br />Debadhikary
           </h1>
-          <p class="hero__role reveal">Software Engineer <span class="sep">/</span> <em>React, TypeScript &amp; Node.js</em></p>
+          <p class="hero__role reveal">Web &amp; Mobile Product Engineer <span class="sep">/</span> <em>Next.js · React Native · iOS &amp; Android</em></p>
           <p class="hero__lede reveal">
-            I build robust, scalable web applications and enjoy turning complex problems into clean, efficient code.
+            I take products from idea to release: Next.js and Astro on the web, React Native on iOS and Android, all the way to signed store builds. Quick to ship, and built to stay fast.
           </p>
 
           <div class="hero__ctas reveal">
-            <a class="btn btn--solid" href="#contact">Get in touch</a>
-            <a class="btn btn--ghost" href="#projects">View work
+            <a class="btn btn--solid magnetic" href="#work">See case studies
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
+            <a class="btn btn--ghost magnetic" href="#contact">Get in touch</a>
           </div>
-
-          <ul class="hero__social reveal" aria-label="Elsewhere">
-            <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>LinkedIn</a></li>
-            <li><a href="mailto:debadhikaryhirak@gmail.com" aria-label="Email">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a></li>
-          </ul>
         </div>
 
         <figure class="hero__portrait reveal">
           <div class="portrait">
-            <img src="/assets/hirak.jpg" alt="Portrait of Hirak Debadhikary in a navy blazer" width="999" height="1250" fetchpriority="high" />
+            <img src="/assets/hirak.jpg" alt="Portrait of Hirak Debadhikary in a navy blazer" width="999" height="1250" fetchpriority="high" data-parallax="-10" />
           </div>
           <figcaption class="portrait__tag">
-            <span class="mono">Based in</span>
-            Alipurduar, West Bengal, India
+            <span class="mono">Based in India · IST</span>
+            Working async with distributed teams
           </figcaption>
         </figure>
       </div>
 
       <div class="container">
         <dl class="stats reveal">
+          <div><dt>Platforms I ship to: web, iOS &amp; Android</dt><dd>3</dd></div>
+          <div><dt>Faster page loads on a production web app</dt><dd>30%</dd></div>
+          <div><dt>Shorter deploy times after CI/CD rebuild</dt><dd>40%</dd></div>
           <div><dt>Shipping production code since</dt><dd>2024</dd></div>
-          <div><dt>Faster page loads</dt><dd>30%</dd></div>
-          <div><dt>Shorter deploy times</dt><dd>40%</dd></div>
-          <div><dt>Hours of hands-on coding practice</dt><dd>1000+</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
+    <!-- ============ MARQUEE (direction follows scroll) ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee">
+        <span>Web <i>✦</i> iOS <i>✦</i> Android <i>✦</i> Shipped to production <i>✦</i>&nbsp;</span>
+        <span>Web <i>✦</i> iOS <i>✦</i> Android <i>✦</i> Shipped to production <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ POSITIONING ============ -->
     <section class="section" id="about">
       <div class="container split">
         <header class="section__head reveal">
-          <p class="kicker">01 · About</p>
-          <h2>Building interfaces people enjoy, on foundations that last.</h2>
+          <p class="kicker">01 · What I do</p>
+          <h2>Two ways I add value to a product team.</h2>
         </header>
-
         <div class="prose reveal">
-          <p>I'm a software developer with a strong foundation in building web applications and a love for elegant solutions to complex problems.</p>
-          <p>I specialise in modern JavaScript, React in particular, and in responsive, user-friendly interfaces. Industry work has taught me to collaborate well in agile teams and to care about the details that make software feel fast and dependable.</p>
-          <p>When I'm not coding, I'm exploring new technologies, contributing to open source, or outdoors keeping a healthy work-life balance.</p>
+          <p>I'm a product engineer who cares about two things: getting useful features into users' hands quickly, and keeping them fast once they're there.</p>
+          <p>I work across the stack and across platforms, so one person can carry a feature from the API to the web app to the iOS and Android builds. I'm based in India (IST, UTC+5:30) and work async with distributed teams, with overlap into UK/EU hours and US-East mornings.</p>
         </div>
       </div>
 
       <div class="container">
-        <ul class="values">
-          <li class="value reveal">
-            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
-            <h3>Clean code</h3>
-            <p>Maintainable code, sound patterns and best practices over clever shortcuts.</p>
+        <div class="angles">
+          <article class="angle reveal">
+            <span class="angle__num">A</span>
+            <h3>Full-Stack Web &amp; Mobile Product Engineer</h3>
+            <p>I own features end to end: Next.js front ends, Node and NestJS APIs, and React Native apps for iOS and Android, from the first pull request to the store listing.</p>
+            <p class="mono">Next.js · React Native · Node.js · TypeScript</p>
+          </article>
+          <article class="angle reveal">
+            <span class="angle__num">B</span>
+            <h3>Performance &amp; Cross-Platform Specialist</h3>
+            <p>I find where an app loses time and fix it: page load, bundle size, smooth 60fps lists on real devices, and release builds that stay stable.</p>
+            <p class="mono">Astro · Next.js · iOS · Android</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">02 · Case studies</p>
+            <h2>Decisions, trade-offs <em>&amp; results</em></h2>
+          </div>
+          <p class="muted section__aside">Client and company code is private, so these focus on the architecture and the outcomes rather than the source.</p>
+        </header>
+
+        <!-- Case 1 -->
+        <article class="case reveal">
+          <div class="case__visual" data-art="mobile" aria-hidden="true">
+            <div class="case__art" data-parallax="-12">
+              <div class="phone"><span></span><span></span><span></span><span></span></div>
+              <div class="phone phone--back"><span></span><span></span><span></span></div>
+            </div>
+            <span class="case__num">01</span>
+          </div>
+          <div class="case__body">
+            <p class="case__meta mono">Client project · Mobile · Android &amp; iOS</p>
+            <h3>Golf coaching &amp; course app</h3>
+            <p class="case__lede">A feature-heavy React Native app with coaching sessions, GPS course maps, a Shopify-powered pro shop and video uploads. It felt slow: screens refetched on every visit, and the release setup wasn't ready for the store.</p>
+
+            <div class="case__cols">
+              <div>
+                <h4>Architecture decisions</h4>
+                <ul>
+                  <li>Separate auth, onboarding and main-app navigators, with drawer and bottom tabs over feature stacks.</li>
+                  <li>Redux Toolkit for shared app state; overlapping stores and app-wide contexts consolidated into scoped providers, so a cart update no longer re-renders the whole tree.</li>
+                  <li>Native capabilities across both platforms: camera, geolocation and sensors for course play, secure token storage in Keychain, runtime permissions.</li>
+                  <li>Shopify Storefront API for in-app commerce.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Performance &amp; release</h4>
+                <ul>
+                  <li>Ran a full performance audit across 14 areas: network, caching, rendering, bundle, maps and build config.</li>
+                  <li>Traced the slowness to 10 root causes, including no API caching, eagerly loaded navigators and heavy production logging.</li>
+                  <li>Ranked fixes into quick wins, refactors and long-term work: caching and prefetch, lazy navigators, log stripping, per-environment configs.</li>
+                  <li>Built the Play Store release pipeline: upload keystore, Gradle release signing and store metadata.</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags"><li>React Native 0.82</li><li>TypeScript</li><li>Redux Toolkit</li><li>React Navigation</li><li>Reanimated</li><li>Vision Camera</li><li>Shopify API</li></ul>
+          </div>
+        </article>
+
+        <!-- Case 2 -->
+        <article class="case case--flip reveal">
+          <div class="case__visual" data-art="web" aria-hidden="true">
+            <div class="case__art" data-parallax="-12">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i></div>
+                <div class="browser__bars"><span style="--h:38%"></span><span style="--h:62%"></span><span style="--h:48%"></span><span style="--h:80%"></span><span style="--h:56%"></span><span style="--h:92%"></span></div>
+              </div>
+            </div>
+            <span class="case__num">02</span>
+          </div>
+          <div class="case__body">
+            <p class="case__meta mono">OPAAI · Web · Apr 2024 – present</p>
+            <h3>Faster loads, faster releases</h3>
+            <p class="case__lede">Production web apps that had to load faster and ship more often without breaking, while the team and codebase kept growing.</p>
+
+            <div class="case__results">
+              <div><strong>30%</strong><span>shorter page load times</span></div>
+              <div><strong>40%</strong><span>shorter deployment time</span></div>
+            </div>
+
+            <div class="case__cols">
+              <div>
+                <h4>Architecture decisions</h4>
+                <ul>
+                  <li>Component architecture with lazy-loaded routes, so users download only the code for the screen they're on.</li>
+                  <li>Redux Toolkit for predictable shared state, and a typed RESTful API layer between front end and Node.js services.</li>
+                  <li>Backend query tuning on the hot paths behind the slowest pages.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Shipping &amp; team</h4>
+                <ul>
+                  <li>CI/CD pipelines with GitHub Actions and Docker: repeatable builds, fewer manual steps, faster releases.</li>
+                  <li>Led code reviews and mentored junior developers on patterns and best practices.</li>
+                  <li>Agile/Scrum delivery with small, reviewable pull requests.</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Redux Toolkit</li><li>Docker</li><li>GitHub Actions</li></ul>
+          </div>
+        </article>
+
+        <!-- Case 3 -->
+        <article class="case reveal">
+          <div class="case__visual" data-art="stack" aria-hidden="true">
+            <div class="case__art" data-parallax="-12">
+              <div class="layers"><span>Next.js 14 · App Router</span><span>NestJS · REST + JWT</span><span>Prisma · SQL</span></div>
+            </div>
+            <span class="case__num">03</span>
+          </div>
+          <div class="case__body">
+            <p class="case__meta mono">Full-stack build · Web · 2026</p>
+            <h3>Online grocery platform</h3>
+            <p class="case__lede">A customer storefront and an admin back office in one repository, set up the way a real team would run it.</p>
+
+            <div class="case__cols">
+              <div>
+                <h4>Architecture decisions</h4>
+                <ul>
+                  <li>Next.js 14 App Router for the storefront and a responsive admin dashboard.</li>
+                  <li>NestJS modules with clear boundaries: catalogue, cart and order engine, addresses, admin analytics and file uploads.</li>
+                  <li>Prisma ORM for a typed schema and managed migrations; JWT authentication.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Shipping &amp; reliability</h4>
+                <ul>
+                  <li>CI matrix that builds, lints and type-checks every push.</li>
+                  <li>Written operations guide: branching model, PR templates, migration workflow, so new contributors can ship on day one.</li>
+                </ul>
+              </div>
+            </div>
+            <ul class="tags"><li>Next.js 14</li><li>NestJS</li><li>Prisma</li><li>TypeScript</li><li>Tailwind CSS</li><li>Framer Motion</li></ul>
+          </div>
+        </article>
+
+        <!-- More work -->
+        <h3 class="subhead reveal">More work</h3>
+        <ul class="rows">
+          <li class="reveal">
+            <a class="row" href="https://voiceofhealthcare.org/" target="_blank" rel="noopener noreferrer">
+              <span class="row__title">Voice of Healthcare</span>
+              <span class="row__desc">Healthcare media platform · React front end, REST APIs</span>
+              <span class="row__type mono">Live site ↗</span>
+            </a>
           </li>
-          <li class="value reveal">
-            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span>
-            <h3>Performance</h3>
-            <p>Lazy loading, lean components and tuned queries, measured rather than guessed.</p>
+          <li class="reveal">
+            <div class="row">
+              <span class="row__title">OneClickSubCancel</span>
+              <span class="row__desc">Zero-login subscription-cancellation tools · Astro 5 static site, 100% client-side</span>
+              <span class="row__type mono">In progress</span>
+            </div>
           </li>
-          <li class="value reveal">
-            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
-            <h3>Always learning</h3>
-            <p>Keeping up with new tools and trends, and passing what I learn on to the team.</p>
+          <li class="reveal">
+            <a class="row" href="https://github.com/Hirak-Debadhikary/kanban-repo-2" target="_blank" rel="noopener noreferrer">
+              <span class="row__title">Kanban task board</span>
+              <span class="row__desc">Trello-style boards for tasks across stages · MERN</span>
+              <span class="row__type mono">Source ↗</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a class="row" href="https://github.com/Hirak-Debadhikary/Chat-App" target="_blank" rel="noopener noreferrer">
+              <span class="row__title">Real-time chat</span>
+              <span class="row__desc">Messaging app · MERN stack</span>
+              <span class="row__type mono">Source ↗</span>
+            </a>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ============ CAPABILITIES ============ -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">03 · Capabilities</p>
+          <h2>Depth where it counts</h2>
+        </header>
+
+        <div class="caps">
+          <div class="cap reveal">
+            <h3><span class="mono">A</span> Web architecture</h3>
+            <ul>
+              <li>React rendering and state: what re-renders, why, and how to keep it cheap</li>
+              <li>Next.js App Router: routing, SSR, React Server Components and caching</li>
+              <li>Astro islands for content-heavy sites that ship almost no JavaScript</li>
+              <li>Strict TypeScript from the API to the UI</li>
+              <li>API integration, JWT auth and security basics done properly</li>
+            </ul>
+          </div>
+          <div class="cap reveal">
+            <h3><span class="mono">B</span> Mobile · React Native</h3>
+            <ul>
+              <li>Navigation with stacks, tabs and drawers</li>
+              <li>State with Redux Toolkit and Zustand</li>
+              <li>Native capabilities: camera, location, sensors, Keychain, permissions</li>
+              <li>Offline-aware data with caching and network detection</li>
+              <li>Android and iOS release builds, signing and store submission</li>
+              <li>Debugging on real devices, not just simulators</li>
+            </ul>
+          </div>
+          <div class="cap reveal">
+            <h3><span class="mono">C</span> Shipping</h3>
+            <ul>
+              <li>CI/CD with GitHub Actions and Docker</li>
+              <li>Clean, modular features delivered under time pressure</li>
+              <li>Performance budgets: load time, bundle size, 60fps lists</li>
+              <li>Async collaboration across time zones: clear specs, PR write-ups, reviews</li>
+              <li>Code reviews and mentoring</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -154,10 +384,10 @@
       <div class="container">
         <header class="section__head section__head--row reveal">
           <div>
-            <p class="kicker">02 · Experience</p>
+            <p class="kicker">04 · Experience</p>
             <h2>Where I've worked</h2>
           </div>
-          <a class="link-arrow" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Download full résumé
+          <a class="link-arrow" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Download résumé
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
           </a>
         </header>
@@ -170,15 +400,15 @@
             </div>
             <div class="job__body">
               <h3>Software Developer</h3>
-              <p class="job__org">Open Platform for Automation and Innovation</p>
+              <p class="job__org">Open Platform for Automation and Innovation (OPAAI)</p>
               <ul>
-                <li>Engineered and maintained high-performance web applications with React.js, TypeScript and Node.js, keeping them modular, scalable and maintainable.</li>
+                <li>Ship web and mobile products end to end with React, Next.js, TypeScript, Node.js and React Native.</li>
+                <li><strong>Cut page load times by 30%</strong> through component architecture, lazy loading and backend query tuning.</li>
                 <li>Designed CI/CD pipelines with GitHub Actions and Docker, <strong>cutting deployment time by 40%</strong>.</li>
-                <li>Optimised frontend and backend performance for a <strong>30% reduction in page load times</strong> through component architecture, lazy loading and query tuning.</li>
-                <li>Led code reviews and mentored junior developers, raising code quality and team productivity.</li>
-                <li>Built responsive, cross-browser applications on RESTful APIs, with Redux Toolkit for state management, in Agile/Scrum teams.</li>
+                <li>Led the architecture, performance audit and Play Store release pipeline of a React Native app for Android and iOS.</li>
+                <li>Lead code reviews and mentor junior developers; Agile/Scrum delivery.</li>
               </ul>
-              <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Redux Toolkit</li><li>Docker</li><li>GitHub Actions</li></ul>
+              <ul class="tags"><li>React</li><li>Next.js</li><li>React Native</li><li>TypeScript</li><li>Node.js</li><li>Docker</li></ul>
             </div>
           </li>
 
@@ -190,8 +420,8 @@
               <h3>Web Developer</h3>
               <p class="job__org">Primewise Consulting</p>
               <ul>
-                <li>Developed intelligent chatbot applications with authentication, session management and feedback collection, integrating front end and APIs.</li>
-                <li>Designed complex conversation flows and dynamic responses with conditional logic and state management, improving engagement and performance.</li>
+                <li>Built chatbot applications with authentication, session management and feedback collection.</li>
+                <li>Designed complex conversation flows with conditional logic and state management, improving engagement and performance.</li>
               </ul>
               <ul class="tags"><li>JavaScript</li><li>React</li><li>REST APIs</li></ul>
             </div>
@@ -208,7 +438,7 @@
           <li class="reveal">
             <span class="mono">2021 – 2023</span>
             <h4>B.A. in Education</h4>
-            <p>Netaji Subhas Open University · Focus on Early Childhood Education</p>
+            <p>Netaji Subhas Open University</p>
           </li>
           <li class="reveal">
             <span class="mono">2017 – 2018</span>
@@ -219,86 +449,31 @@
       </div>
     </section>
 
-    <!-- ============ SKILLS ============ -->
+    <!-- ============ TOOLKIT ============ -->
     <section class="section" id="skills">
       <div class="container">
         <header class="section__head reveal">
-          <p class="kicker">03 · Skills</p>
-          <h2>The toolkit I reach for</h2>
+          <p class="kicker">05 · Toolkit</p>
+          <h2>What I build with</h2>
         </header>
 
         <div class="skills">
           <div class="skillset reveal">
-            <h3><span class="mono">A</span> Frontend</h3>
-            <ul class="chips">
-              <li>React.js</li><li>TypeScript</li><li>JavaScript</li><li>Next.js</li><li>Redux</li><li>Redux Toolkit</li><li>Tailwind CSS</li><li>Chakra UI</li><li>HTML</li><li>CSS</li>
-            </ul>
+            <h3>Web</h3>
+            <ul class="chips"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Astro</li><li>JavaScript</li><li>Redux Toolkit</li><li>Zustand</li><li>Tailwind CSS</li><li>Chakra UI</li><li>Framer Motion</li></ul>
           </div>
           <div class="skillset reveal">
-            <h3><span class="mono">B</span> Backend &amp; data</h3>
-            <ul class="chips">
-              <li>Node.js</li><li>Express</li><li>JWT Auth</li><li>MongoDB</li><li>Mongoose</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li>
-            </ul>
+            <h3>Mobile</h3>
+            <ul class="chips"><li>React Native</li><li>React Navigation</li><li>Reanimated</li><li>NativeWind</li><li>Android · Gradle</li><li>iOS · Xcode</li><li>Play Console</li></ul>
           </div>
           <div class="skillset reveal">
-            <h3><span class="mono">C</span> Tools &amp; delivery</h3>
-            <ul class="chips">
-              <li>Git &amp; GitHub</li><li>Docker</li><li>Postman</li><li>VS Code</li><li>ESLint</li><li>Prettier</li><li>Vercel</li><li>Netlify</li><li>Render</li><li>Slack</li><li>Notion</li>
-            </ul>
+            <h3>Backend &amp; integrations</h3>
+            <ul class="chips"><li>Node.js</li><li>NestJS</li><li>Express</li><li>Prisma</li><li>JWT Auth</li><li>PostgreSQL</li><li>MongoDB</li><li>MySQL</li><li>Supabase</li><li>Zoho</li><li>Shopify API</li></ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section section--alt" id="projects">
-      <div class="container">
-        <header class="section__head section__head--row reveal">
-          <div>
-            <p class="kicker">04 · Projects</p>
-            <h2>Selected work</h2>
+          <div class="skillset reveal">
+            <h3>Delivery</h3>
+            <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Docker</li><li>Jest</li><li>ESLint</li><li>Vercel</li><li>Cloudflare Pages</li><li>Netlify</li><li>Postman</li></ul>
           </div>
-          <a class="link-arrow" href="https://github.com/Hirak-Debadhikary?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
-        </header>
-
-        <div class="projects">
-          <article class="project reveal">
-            <div class="project__art" data-art="1" aria-hidden="true">
-              <span class="project__num">01</span>
-            </div>
-            <div class="project__body">
-              <h3>E-Commerce Platform</h3>
-              <p>A full-stack store with user authentication, product catalogue, shopping cart and payment processing.</p>
-              <ul class="tags"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Stripe</li></ul>
-              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project__art" data-art="2" aria-hidden="true">
-              <span class="project__num">02</span>
-            </div>
-            <div class="project__body">
-              <h3>Task Management App</h3>
-              <p>A responsive task manager with drag-and-drop boards, collaboration and real-time updates.</p>
-              <ul class="tags"><li>React</li><li>Firebase</li><li>Tailwind CSS</li><li>React DnD</li></ul>
-              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project__art" data-art="3" aria-hidden="true">
-              <span class="project__num">03</span>
-            </div>
-            <div class="project__body">
-              <h3>Weather Dashboard</h3>
-              <p>Real-time weather, forecasts and interactive maps for locations worldwide.</p>
-              <ul class="tags"><li>React</li><li>Redux</li><li>Weather API</li><li>Chart.js</li></ul>
-              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
         </div>
 
         <!-- GitHub activity -->
@@ -307,7 +482,7 @@
             <h3>GitHub activity</h3>
             <p class="mono" id="ghTotal">Loading contributions…</p>
           </div>
-          <div class="gh__scroll">
+          <div class="gh__scroll" data-lenis-prevent-wheel>
             <div class="gh__grid" id="ghGrid" role="img" aria-label="GitHub contribution calendar for the last year"></div>
           </div>
           <div class="gh__foot">
@@ -318,72 +493,79 @@
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="section" id="contact">
+    <!-- ============ CONTACT FORM ============ -->
+    <section class="section section--last" id="contact">
       <div class="container contact">
         <div class="contact__intro reveal">
-          <p class="kicker">05 · Contact</p>
-          <h2>Have a project or a role in mind? <em>Let's talk.</em></h2>
-          <p class="muted">I'm always open to new projects, creative ideas and opportunities to be part of your team.</p>
-
+          <p class="kicker">06 · Contact</p>
+          <h2>Hiring for web or mobile? <em>Let's talk.</em></h2>
+          <p class="muted">Tell me about the product, the team and the timeline. I usually reply within a day.</p>
           <ul class="contact__list">
-            <li>
-              <span class="mono">Email</span>
-              <a href="mailto:debadhikaryhirak@gmail.com">debadhikaryhirak@gmail.com</a>
-            </li>
-            <li>
-              <span class="mono">Phone</span>
-              <a href="tel:+918918217327">+91 89182 17327</a>
-            </li>
-            <li>
-              <span class="mono">Location</span>
-              <span>Alipurduar, West Bengal, India</span>
-            </li>
+            <li><span class="mono">Email</span><a href="mailto:debadhikaryhirak@gmail.com">debadhikaryhirak@gmail.com</a></li>
+            <li><span class="mono">Phone</span><a href="tel:+918918217327">+91 89182 17327</a></li>
+            <li><span class="mono">Time zone</span><span>IST (UTC+5:30) · remote-first</span></li>
           </ul>
         </div>
 
         <form class="form reveal" id="contactForm" novalidate>
           <div class="form__row">
-            <label>
-              <span>Name</span>
-              <input name="name" type="text" autocomplete="name" required placeholder="Your name" />
-            </label>
-            <label>
-              <span>Email</span>
-              <input name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
-            </label>
+            <label><span>Name</span><input name="name" type="text" autocomplete="name" required placeholder="Your name" /></label>
+            <label><span>Email</span><input name="email" type="email" autocomplete="email" required placeholder="you@company.com" /></label>
           </div>
-          <label>
-            <span>Subject</span>
-            <input name="subject" type="text" required placeholder="What's it about?" />
-          </label>
-          <label>
-            <span>Message</span>
-            <textarea name="message" rows="5" required placeholder="I'd like to discuss a project…"></textarea>
-          </label>
+          <label><span>Subject</span><input name="subject" type="text" required placeholder="Role, project or question" /></label>
+          <label><span>Message</span><textarea name="message" rows="5" required placeholder="A bit about the product and team…"></textarea></label>
           <div class="form__foot">
-            <button class="btn btn--solid" type="submit">Send message
+            <button class="btn btn--solid magnetic" type="submit">Send message
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
             </button>
             <p class="form__note" id="formNote" role="status">Opens in your email app.</p>
           </div>
         </form>
       </div>
+      <!-- Rounded edge that flattens as the footer slides up -->
+      <div class="curve" id="curve" aria-hidden="true"><span></span></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p>© <span id="year">2026</span> Hirak Debadhikary</p>
-      <ul>
-        <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="mailto:debadhikaryhirak@gmail.com">Email</a></li>
-        <li><a href="#top">Back to top ↑</a></li>
-      </ul>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner" id="footerInner">
+      <div class="footer__head">
+        <img class="footer__avatar" src="/assets/hirak.jpg" alt="" width="64" height="64" loading="lazy" />
+        <h2>Let's build<br />something together</h2>
+      </div>
+
+      <div class="footer__cta">
+        <span class="footer__rule"></span>
+        <a class="round magnetic" href="mailto:debadhikaryhirak@gmail.com"><span class="magnetic__inner">Get in touch</span></a>
+      </div>
+
+      <div class="footer__pills">
+        <a class="pill magnetic" href="mailto:debadhikaryhirak@gmail.com">debadhikaryhirak@gmail.com</a>
+        <a class="pill magnetic" href="tel:+918918217327">+91 89182 17327</a>
+      </div>
+
+      <div class="footer__bar">
+        <div>
+          <p class="mono">Local time</p>
+          <p id="localTime">IST</p>
+        </div>
+        <div>
+          <p class="mono">Socials</p>
+          <ul>
+            <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="#top">Back to top ↑</a></li>
+          </ul>
+        </div>
+        <p class="footer__copy">© <span id="year">2026</span> Hirak Debadhikary</p>
+      </div>
     </div>
   </footer>
 
-  <script src="/js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
