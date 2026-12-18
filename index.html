@@ -1,43 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hirak Debadhikary | Software Engineer</title>
-    <meta
-      name="description"
-      content="Professional portfolio showcasing my skills, projects and experience as a software Engineer."
-    />
-    <meta name="author" content="Hirak Debadhikary" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hirak Debadhikary | Software Engineer</title>
+  <meta name="description" content="Hirak Debadhikary, a software engineer who builds fast, scalable web applications with React, TypeScript and Node.js." />
+  <meta name="author" content="Hirak Debadhikary" />
+  <meta property="og:title" content="Hirak Debadhikary | Software Engineer" />
+  <meta property="og:description" content="Software engineer building fast, scalable web applications with React, TypeScript and Node.js." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://hirak-debadhikary.github.io/assets/hirak.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#14171c" />
+  <link rel="icon" href="/favicon.ico" />
 
-    <meta
-      property="og:title"
-      content="Professional Portfolio | Software Engineer"
-    />
-    <meta
-      property="og:description"
-      content="Professional portfolio showcasing my skills, projects and experience as a software Engineer."
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:image"
-      content="https://lovable.dev/opengraph-image-p98pqg.png"
-    />
+  <!-- Apply the saved or system theme before paint, so there is no flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta
-      name="twitter:image"
-      content="https://lovable.dev/opengraph-image-p98pqg.png"
-    />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
-    <script type="module" crossorigin src="/assets/index-ByZPhExQ.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BHeWooiL.css">
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
 
-  <body>
-    <div id="root"></div>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
-  </body>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Back to top">
+        <span class="brand__mark">HD</span>
+        <span class="brand__name">Hirak Debadhikary</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn--small btn--solid nav__cta" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Résumé</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal"><span class="dot"></span> Available for new opportunities</p>
+          <h1 class="hero__title reveal">
+            Hirak<br />Debadhikary
+          </h1>
+          <p class="hero__role reveal">Software Engineer <span class="sep">/</span> <em>React, TypeScript &amp; Node.js</em></p>
+          <p class="hero__lede reveal">
+            I build robust, scalable web applications and enjoy turning complex problems into clean, efficient code.
+          </p>
+
+          <div class="hero__ctas reveal">
+            <a class="btn btn--solid" href="#contact">Get in touch</a>
+            <a class="btn btn--ghost" href="#projects">View work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero__social reveal" aria-label="Elsewhere">
+            <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>LinkedIn</a></li>
+            <li><a href="mailto:debadhikaryhirak@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a></li>
+          </ul>
+        </div>
+
+        <figure class="hero__portrait reveal">
+          <div class="portrait">
+            <img src="/assets/hirak.jpg" alt="Portrait of Hirak Debadhikary in a navy blazer" width="999" height="1250" fetchpriority="high" />
+          </div>
+          <figcaption class="portrait__tag">
+            <span class="mono">Based in</span>
+            Alipurduar, West Bengal, India
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <dl class="stats reveal">
+          <div><dt>Shipping production code since</dt><dd>2024</dd></div>
+          <div><dt>Faster page loads</dt><dd>30%</dd></div>
+          <div><dt>Shorter deploy times</dt><dd>40%</dd></div>
+          <div><dt>Hours of hands-on coding practice</dt><dd>1000+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container split">
+        <header class="section__head reveal">
+          <p class="kicker">01 · About</p>
+          <h2>Building interfaces people enjoy, on foundations that last.</h2>
+        </header>
+
+        <div class="prose reveal">
+          <p>I'm a software developer with a strong foundation in building web applications and a love for elegant solutions to complex problems.</p>
+          <p>I specialise in modern JavaScript, React in particular, and in responsive, user-friendly interfaces. Industry work has taught me to collaborate well in agile teams and to care about the details that make software feel fast and dependable.</p>
+          <p>When I'm not coding, I'm exploring new technologies, contributing to open source, or outdoors keeping a healthy work-life balance.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="values">
+          <li class="value reveal">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+            <h3>Clean code</h3>
+            <p>Maintainable code, sound patterns and best practices over clever shortcuts.</p>
+          </li>
+          <li class="value reveal">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span>
+            <h3>Performance</h3>
+            <p>Lazy loading, lean components and tuned queries, measured rather than guessed.</p>
+          </li>
+          <li class="value reveal">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            <h3>Always learning</h3>
+            <p>Keeping up with new tools and trends, and passing what I learn on to the team.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">02 · Experience</p>
+            <h2>Where I've worked</h2>
+          </div>
+          <a class="link-arrow" href="/assets/HirakDebadhikary-resume-BjBJwE__.pdf" download="Hirak_Debadhikary_Resume.pdf">Download full résumé
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </header>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job__meta">
+              <span class="mono">Apr 2024 – Present</span>
+              <span class="badge">Current</span>
+            </div>
+            <div class="job__body">
+              <h3>Software Developer</h3>
+              <p class="job__org">Open Platform for Automation and Innovation</p>
+              <ul>
+                <li>Engineered and maintained high-performance web applications with React.js, TypeScript and Node.js, keeping them modular, scalable and maintainable.</li>
+                <li>Designed CI/CD pipelines with GitHub Actions and Docker, <strong>cutting deployment time by 40%</strong>.</li>
+                <li>Optimised frontend and backend performance for a <strong>30% reduction in page load times</strong> through component architecture, lazy loading and query tuning.</li>
+                <li>Led code reviews and mentored junior developers, raising code quality and team productivity.</li>
+                <li>Built responsive, cross-browser applications on RESTful APIs, with Redux Toolkit for state management, in Agile/Scrum teams.</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Redux Toolkit</li><li>Docker</li><li>GitHub Actions</li></ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__meta">
+              <span class="mono">Jan 2024 – Mar 2024</span>
+            </div>
+            <div class="job__body">
+              <h3>Web Developer</h3>
+              <p class="job__org">Primewise Consulting</p>
+              <ul>
+                <li>Developed intelligent chatbot applications with authentication, session management and feedback collection, integrating front end and APIs.</li>
+                <li>Designed complex conversation flows and dynamic responses with conditional logic and state management, improving engagement and performance.</li>
+              </ul>
+              <ul class="tags"><li>JavaScript</li><li>React</li><li>REST APIs</li></ul>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subhead reveal">Education</h3>
+        <ul class="edu">
+          <li class="reveal">
+            <span class="mono">2022 – 2023</span>
+            <h4>Full Stack Web Development (MERN)</h4>
+            <p>Masai School · 1000+ hours of coding practice and 10+ projects</p>
+          </li>
+          <li class="reveal">
+            <span class="mono">2021 – 2023</span>
+            <h4>B.A. in Education</h4>
+            <p>Netaji Subhas Open University · Focus on Early Childhood Education</p>
+          </li>
+          <li class="reveal">
+            <span class="mono">2017 – 2018</span>
+            <h4>Higher Secondary</h4>
+            <p>Salsalabari Model High School</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">03 · Skills</p>
+          <h2>The toolkit I reach for</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skillset reveal">
+            <h3><span class="mono">A</span> Frontend</h3>
+            <ul class="chips">
+              <li>React.js</li><li>TypeScript</li><li>JavaScript</li><li>Next.js</li><li>Redux</li><li>Redux Toolkit</li><li>Tailwind CSS</li><li>Chakra UI</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+          <div class="skillset reveal">
+            <h3><span class="mono">B</span> Backend &amp; data</h3>
+            <ul class="chips">
+              <li>Node.js</li><li>Express</li><li>JWT Auth</li><li>MongoDB</li><li>Mongoose</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li>
+            </ul>
+          </div>
+          <div class="skillset reveal">
+            <h3><span class="mono">C</span> Tools &amp; delivery</h3>
+            <ul class="chips">
+              <li>Git &amp; GitHub</li><li>Docker</li><li>Postman</li><li>VS Code</li><li>ESLint</li><li>Prettier</li><li>Vercel</li><li>Netlify</li><li>Render</li><li>Slack</li><li>Notion</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">04 · Projects</p>
+            <h2>Selected work</h2>
+          </div>
+          <a class="link-arrow" href="https://github.com/Hirak-Debadhikary?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </header>
+
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__art" data-art="1" aria-hidden="true">
+              <span class="project__num">01</span>
+            </div>
+            <div class="project__body">
+              <h3>E-Commerce Platform</h3>
+              <p>A full-stack store with user authentication, product catalogue, shopping cart and payment processing.</p>
+              <ul class="tags"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Stripe</li></ul>
+              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__art" data-art="2" aria-hidden="true">
+              <span class="project__num">02</span>
+            </div>
+            <div class="project__body">
+              <h3>Task Management App</h3>
+              <p>A responsive task manager with drag-and-drop boards, collaboration and real-time updates.</p>
+              <ul class="tags"><li>React</li><li>Firebase</li><li>Tailwind CSS</li><li>React DnD</li></ul>
+              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__art" data-art="3" aria-hidden="true">
+              <span class="project__num">03</span>
+            </div>
+            <div class="project__body">
+              <h3>Weather Dashboard</h3>
+              <p>Real-time weather, forecasts and interactive maps for locations worldwide.</p>
+              <ul class="tags"><li>React</li><li>Redux</li><li>Weather API</li><li>Chart.js</li></ul>
+              <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">Source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- GitHub activity -->
+        <div class="gh reveal" id="github">
+          <div class="gh__head">
+            <h3>GitHub activity</h3>
+            <p class="mono" id="ghTotal">Loading contributions…</p>
+          </div>
+          <div class="gh__scroll">
+            <div class="gh__grid" id="ghGrid" role="img" aria-label="GitHub contribution calendar for the last year"></div>
+          </div>
+          <div class="gh__foot">
+            <a class="link-arrow" href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">View profile on GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <span class="gh__legend mono">Less <i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i> More</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__intro reveal">
+          <p class="kicker">05 · Contact</p>
+          <h2>Have a project or a role in mind? <em>Let's talk.</em></h2>
+          <p class="muted">I'm always open to new projects, creative ideas and opportunities to be part of your team.</p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="mono">Email</span>
+              <a href="mailto:debadhikaryhirak@gmail.com">debadhikaryhirak@gmail.com</a>
+            </li>
+            <li>
+              <span class="mono">Phone</span>
+              <a href="tel:+918918217327">+91 89182 17327</a>
+            </li>
+            <li>
+              <span class="mono">Location</span>
+              <span>Alipurduar, West Bengal, India</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" autocomplete="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
+            </label>
+          </div>
+          <label>
+            <span>Subject</span>
+            <input name="subject" type="text" required placeholder="What's it about?" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="I'd like to discuss a project…"></textarea>
+          </label>
+          <div class="form__foot">
+            <button class="btn btn--solid" type="submit">Send message
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
+            </button>
+            <p class="form__note" id="formNote" role="status">Opens in your email app.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Hirak Debadhikary</p>
+      <ul>
+        <li><a href="https://github.com/Hirak-Debadhikary" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/hirak-debadhikary-374b9522b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:debadhikaryhirak@gmail.com">Email</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
 </html>
